@@ -23,3 +23,5 @@ Every solution I deliver is built **through AI** — intelligent agents, workflo
 ## 📩 Get a free AI audit
 
 DM **'AUDIT'** on [Facebook](https://www.facebook.com/Shouvikpaulhridoy) or [Instagram](https://www.instagram.com/shauvik_paul) — I'll show you exactly where AI saves your business time and money.
+
+📫 Email: shouvikpaul.contact@gmail.com
